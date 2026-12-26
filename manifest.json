@@ -1,0 +1,27 @@
+{
+  "name": "ブログシタガキ｜学校HPの記事の下書きと写真の掲載許可チェック",
+  "short_name": "ブログシタガキ",
+  "description": "記事：題・日付・分類（行事・授業・部活動・生徒会・お知らせ）・担当・状態（下書き→確認待ち→公開済み）。ひな形：分類ごとに「○月○日（曜）、○年生が○○を行いました。」から始まる文の型、空らんを入れると文になる。写真：スマホの写真を小さくし",
+  "id": "/blog-shitagaki/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#2563eb",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
